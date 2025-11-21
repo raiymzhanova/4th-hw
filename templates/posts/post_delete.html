@@ -1,0 +1,12 @@
+<h2>Подтверждение удаления</h2>
+
+<p>Вы уверены, что хотите удалить пост: <strong>"{{ post.title }}"</strong>?</p>
+
+<form method="post">
+    {% csrf_token %}
+    <button type="submit" style="color: red;">Да, удалить навсегда</button>
+</form>
+
+<p>
+    <a href="{% url 'post_detail' post_id=post.id %}">Отмена (Вернуться к посту)</a>
+</p>
